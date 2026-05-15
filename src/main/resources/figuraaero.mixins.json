@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.robo.figuraaero.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FiguraAPIManagerMixin",
+    "FiguraDocsManagerMixin",
+    "FiguraGlobalsDocsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+
+license="${mod_license}"
+
+[[mods]]
+
+modId="${mod_id}"
+version="${mod_version}" 
+displayName="${mod_name}"
+
+authors="KingRoboLizard"
+
+description='''
+A basic figura addon mod to add support for create aeronautics/sable
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
